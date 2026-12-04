@@ -1,0 +1,18 @@
+Pendiente de ejecución real en Google Colab. No acredita extracción.
+2026-11-25 00:28:46,522 INFO NumExpr defaulting to 2 threads.
+2026-11-25 00:28:47,477 INFO API https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07803NM/json/2014-01/2023-12/ing HTTP 200
+2026-11-25 00:28:47,478 INFO PN07803NM: 120 filas
+2026-11-25 00:28:49,239 INFO API https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07806NM/json/2014-01/2023-12/ing HTTP 200
+2026-11-25 00:28:49,241 INFO PN07806NM: 120 filas
+2026-11-25 00:28:51,055 INFO API https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07823NM/json/2014-01/2023-12/ing HTTP 200
+2026-11-25 00:28:51,063 INFO PN07823NM: 120 filas
+2026-11-25 00:28:52,993 INFO API https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN07826NM/json/2014-01/2023-12/ing HTTP 200
+2026-11-25 00:28:52,998 INFO PN07826NM: 120 filas
+2026-11-25 00:28:55,356 INFO NumExpr defaulting to 2 threads.
+2026-11-25 00:28:57,279 INFO robots.txt HTTP 200
+2026-11-25 00:29:00,041 INFO SMV https://www.smv.gob.pe/SIMV/Uploads/Estadistica_MAV_Portal_Dic2023.pdf HTTP 200
+2026-11-25 00:29:03,845 INFO SMV: 167 colocaciones extraídas
+2026-11-25 00:29:04,553 INFO NumExpr defaulting to 2 threads.
+2026-11-25 00:29:05,025 INFO Comparables 140; meses efectivos 87; hash 5415bb3ff28770e022350076531e0f17e92fb69e1849cc41cd91501e45f0135f
+2026-11-25 00:29:05,619 INFO NumExpr defaulting to 2 threads.
+2026-11-25 00:29:08,419 INFO Tablas y figuras generadas
