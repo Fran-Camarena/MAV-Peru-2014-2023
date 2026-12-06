@@ -109,4 +109,4 @@ Los manifiestos de datos originales y procesados están en metodologia/. En Linu
 El historial registra publicaciones reales en fechas distintas. El código, los siete archivos de datos crudos, las dos bases procesadas, las tablas y las diez figuras están publicados. La estructura se comprobó contra el numeral 2.5. No se reescribió el historial ni se alteraron los datos para reorganizar la entrega. La demostración en vivo, el número del tema y la aceptación del formato académico corresponden a la verificación final del estudiante y del docente.
 
 ## Declaración de apoyo técnico
-Se utilizó ChatGPT para organizar materiales, revisar código, ejecutar pruebas con los archivos archivados y preparar la publicación. El estudiante debe revisar los resultados, acreditar su proceso de trabajo y explicar personalmente los scripts y su extracción.
+Se utilizaron herramientas de inteligencia artificial como apoyo técnico para organizar materiales, revisar código, verificar la reproducibilidad y preparar la publicación. El estudiante debe revisar los resultados y explicar personalmente los procedimientos.
