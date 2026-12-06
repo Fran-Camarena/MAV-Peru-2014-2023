@@ -1,10 +1,56 @@
-# Mercado Alternativo de Valores del Perú (2014–2023)
+# Base de datos y código — Fran Camarena Alvarez
+
+Mercado Alternativo de Valores del Perú (2014–2023) | Unidad II
 
 **Autor:** Fran Camarena Alvarez — matrícula 2024200487f.  
 **Curso:** Finanzas I (055D), Unidad II, Facultad de Economía, UNCP.  
 **Docente:** Dr. Ciro Iván Machacuay Meza.  
 **Tema del temario:** Mercado Alternativo de Valores (MAV); número oficial pendiente de confirmación.  
 **Repositorio:** https://github.com/Fran-Camarena/MAV-Peru-2014-2023
+
+## Estructura de entrega — Carpeta N.º 3
+
+La raíz de este repositorio corresponde a **Base de datos y código Fran Camarena Alvarez**, según los numerales 2.4.2 y 2.5 de la consigna de Finanzas I. Para la entrega EXANTE, descargar el repositorio y colocar sus contenidos dentro de esa carpeta de la entrega general; no sustituye las carpetas N.º 1 (Productos) ni N.º 2 (Desarrollo).
+
+| Elemento exigido | Ubicación en GitHub |
+|---|---|
+| Cuatro scripts obligatorios | [codigo/](codigo/): [01_extraccion_api.py](codigo/01_extraccion_api.py), [02_scraping_web.py](codigo/02_scraping_web.py), [03_limpieza_datos.py](codigo/03_limpieza_datos.py), [04_analisis.py](codigo/04_analisis.py) |
+| Datos crudos | [datos_crudos/](datos_crudos/): cuatro JSON originales BCRP, PDF original SMV y dos CSV de extracción |
+| Datos procesados | [datos_procesados/](datos_procesados/): [datos_procesados_2024200487f.csv](datos_procesados/datos_procesados_2024200487f.csv) y [mensual_2024200487f.csv](datos_procesados/mensual_2024200487f.csv) |
+| Tablas y figuras | [salidas/](salidas/): diez CSV (incluida la relación de exclusiones), diez PNG y dos JSON |
+| Diccionario de variables | [diccionario_variables.md](diccionario_variables.md) |
+| README | [README.md](README.md) |
+| Dependencias exactas | [requirements.txt](requirements.txt) |
+| Variables de entorno | [.env.example](.env.example) |
+| Log de ejecución | [log_ejecucion.txt](log_ejecucion.txt) (histórico, con su advertencia original); [log_verificacion.txt](log_verificacion.txt) (verificación posterior) |
+| Incidencias | [incidencias_fuente.md](incidencias_fuente.md) |
+| Enlace del repositorio | [enlace_github.txt](enlace_github.txt) |
+| Huella SHA-256 | [sha256.txt](sha256.txt) y [manifiestos de integridad](metodologia/) |
+
+**Archivos complementarios:** [05_contraste_adicional.py](codigo/05_contraste_adicional.py), invocado por el cuarto script; [verificar_reproduccion.py](verificar_reproduccion.py); [metodologia/](metodologia/); [documentos/](documentos/), que contiene el resumen del artículo; [.github/workflows/](.github/workflows/), que contiene la prueba automatizada, y .gitignore. No sustituyen ningún archivo obligatorio. Los archivos crudos conservan los nombres diferenciados por fuente y el código de matrícula; no se concatenan fuentes heterogéneas para crear un único CSV artificial.
+
+Estructura de la entrega general (fuera del repositorio):
+
+```text
+CAMARENA_ALVAREZ_FRAN_UNIDAD-II.zip
+├── Productos Fran Camarena Alvarez/
+├── Desarrollo Fran Camarena Alvarez/
+└── Base de datos y código Fran Camarena Alvarez/
+    ├── codigo/
+    ├── datos_crudos/
+    ├── datos_procesados/
+    ├── salidas/
+    ├── diccionario_variables.md
+    ├── README.md
+    ├── requirements.txt
+    ├── .env.example
+    ├── log_ejecucion.txt
+    ├── incidencias_fuente.md
+    ├── enlace_github.txt
+    └── Archivos complementarios de verificación
+```
+
+Las carpetas Productos y Desarrollo deben completarse según la consigna, con los documentos y fuentes editables correspondientes. Este repositorio no certifica que esas dos carpetas estén completas.
 
 ## Objetivo y alcance
 Estimar el diferencial entre la tasa de colocación del MAV y una referencia de tasas bancarias de medianas empresas, emparejando mes, moneda y tramo de vencimiento. Estudio cuantitativo observacional; spread en puntos porcentuales = tasa bancaria (%) menos tasa MAV (%). No mide el costo efectivo total ni identifica causalidad.
@@ -29,7 +75,7 @@ Entorno de verificación: Python 3.13.5, Linux x86_64; versiones exactas de depe
 python -m pip install -r requirements.txt
 python verificar_reproduccion.py
 ```
-La prueba crea una carpeta temporal y no modifica los archivos entregados. Requiere los cinco insumos originales en datos_crudos/, incluido smv_original_2024200487f.pdf. Si todavía no está en GitHub, incorporarlo desde el paquete técnico original, verificando su SHA-256.
+La prueba crea una carpeta temporal y no modifica los archivos entregados. Requiere los cinco insumos originales en datos_crudos/, incluido smv_original_2024200487f.pdf. El PDF y los otros cuatro insumos ya están publicados en datos_crudos/. La ejecución de GitHub Actions [47587901270](https://github.com/Fran-Camarena/MAV-Peru-2014-2023/actions/runs/47587901270) verificó los hashes y reprodujo las dos bases con coincidencia del 100 % en modo archivo.
 
 Para una consulta nueva desde una carpeta temporal:
 ```sh
@@ -49,7 +95,7 @@ cec7900c8d5b4382cba9faf2540fdb784144f3ab62610480dc17f7edf23a1671
 SHA-256 del PDF original de SMV:
 069ea89671a2250e5e8a85b56218bc813ec61c83c9517afc279ded5342cabea2
 
-Los manifiestos de datos originales y procesados están en metodologia/. En Linux, use sha256sum -c metodologia/sha256_originales.txt y sha256sum -c metodologia/sha256_procesados.txt después de incorporar todos los archivos.
+Los manifiestos de datos originales y procesados están en metodologia/. En Linux, use sha256sum -c metodologia/sha256_originales.txt y sha256sum -c metodologia/sha256_procesados.txt desde la raíz del repositorio.
 
 ## Organización
 - codigo/: cuatro scripts exigidos y complemento estadístico.
@@ -58,9 +104,9 @@ Los manifiestos de datos originales y procesados están en metodologia/. En Linu
 - salidas/: tablas, resultados y gráficos.
 - diccionario_variables.md, requirements.txt, .env.example, log_ejecucion.txt (histórico), log_verificacion.txt (prueba actual), incidencias_fuente.md y manifiestos.
 - verificar_reproduccion.py: prueba independiente y criterio de equivalencia.
-- documentos/: materiales académicos y enlace para QR.
+- documentos/: resumen del artículo; enlace_github.txt: dirección estable para el QR y la ficha de evaluación.
 
-El historial registra publicaciones reales en fechas distintas. El código y los datos tabulares se han actualizado; comprobar que los archivos binarios originales y figuras estén cargados antes de presentar el repositorio. La demostración en vivo, el número del tema y la aceptación del formato académico corresponden a la verificación final del estudiante y del docente.
+El historial registra publicaciones reales en fechas distintas. El código, los siete archivos de datos crudos, las dos bases procesadas, las tablas y las diez figuras están publicados. La estructura se comprobó contra el numeral 2.5. No se reescribió el historial ni se alteraron los datos para reorganizar la entrega. La demostración en vivo, el número del tema y la aceptación del formato académico corresponden a la verificación final del estudiante y del docente.
 
 ## Declaración de apoyo técnico
 Se utilizó ChatGPT para organizar materiales, revisar código, ejecutar pruebas con los archivos archivados y preparar la publicación. El estudiante debe revisar los resultados, acreditar su proceso de trabajo y explicar personalmente los scripts y su extracción.
