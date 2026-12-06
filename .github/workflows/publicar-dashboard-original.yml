@@ -3,7 +3,8 @@ on:
   push:
     branches: [main]
     paths:
-      - MAV_Dashboard_Navegacion_GitHub_Pages.zip
+      - 'MAV_Dashboard_Navegacion_GitHub_Pages*.zip'
+      - '.github/workflows/publicar-dashboard-original.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,7 +22,7 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path, PurePosixPath
           import hashlib, shutil, stat, tempfile, zipfile
-          p = Path('MAV_Dashboard_Navegacion_GitHub_Pages.zip')
+          p = Path('MAV_Dashboard_Navegacion_GitHub_Pages (2).zip')
           expected = 'f85b1126b9beddd5b3abeddaaee06fd324f0ef4265921c23229b9e466b803eca'
           assert p.is_file(), 'Subir primero el ZIP original a la raíz del repositorio'
           assert hashlib.sha256(p.read_bytes()).hexdigest() == expected, 'El ZIP no coincide con la versión original verificada'
@@ -54,7 +55,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A docs/
-          git rm -- MAV_Dashboard_Navegacion_GitHub_Pages.zip
+          git rm -- 'MAV_Dashboard_Navegacion_GitHub_Pages (2).zip'
           git commit -m 'Publicar dashboard original completo, navegación y documentos'
           git push origin HEAD:main
           echo 'Dashboard restaurado. Comprobar GitHub Pages; si el commit del bot no activa la publicación, realizar un commit adicional mediante el usuario o la conexión de GitHub.'
