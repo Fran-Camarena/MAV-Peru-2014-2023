@@ -1,0 +1,60 @@
+name: Publicar dashboard original
+on:
+  push:
+    branches: [main]
+    paths:
+      - MAV_Dashboard_Navegacion_GitHub_Pages.zip
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dashboard-original
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar y restaurar el paquete original sin modificar su diseño
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          import hashlib, shutil, stat, tempfile, zipfile
+          p = Path('MAV_Dashboard_Navegacion_GitHub_Pages.zip')
+          expected = 'f85b1126b9beddd5b3abeddaaee06fd324f0ef4265921c23229b9e466b803eca'
+          assert p.is_file(), 'Subir primero el ZIP original a la raíz del repositorio'
+          assert hashlib.sha256(p.read_bytes()).hexdigest() == expected, 'El ZIP no coincide con la versión original verificada'
+          with tempfile.TemporaryDirectory() as tmp:
+              target = Path(tmp)
+              with zipfile.ZipFile(p) as z:
+                  entries = z.infolist()
+                  assert len(entries) == 142
+                  assert z.testzip() is None
+                  assert len(set(x.filename for x in entries)) == len(entries)
+                  for item in entries:
+                      name = PurePosixPath(item.filename)
+                      assert name.parts[0] == 'docs' and len(name.parts) > 1
+                      assert not name.is_absolute() and '..' not in name.parts
+                      assert not stat.S_ISLNK(item.external_attr >> 16)
+                      z.extract(item, target)
+                  for item in entries:
+                      if not item.is_dir():
+                          assert (target/item.filename).read_bytes() == z.read(item)
+              for name in ['index.html','style.css','app.js','data.js','.nojekyll']:
+                  assert (target/'docs'/name).is_file()
+              if Path('docs').exists():
+                  shutil.rmtree('docs')
+              shutil.copytree(target/'docs', 'docs')
+          print('142 archivos originales restaurados byte por byte.')
+          PY
+      - name: Registrar la publicación y retirar el ZIP de la raíz
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A docs/
+          git rm -- MAV_Dashboard_Navegacion_GitHub_Pages.zip
+          git commit -m 'Publicar dashboard original completo, navegación y documentos'
+          git push origin HEAD:main
+          echo 'Dashboard restaurado. Comprobar GitHub Pages; si el commit del bot no activa la publicación, realizar un commit adicional mediante el usuario o la conexión de GitHub.'
