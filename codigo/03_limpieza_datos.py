@@ -1,9 +1,10 @@
 # Fran Camarena Alvarez
 # Matrícula: 2024200487f
 # Tema: Mercado Alternativo de Valores (MAV); número pendiente
-# Fecha de extracción: 2026-11-25 (según log archivado; zona horaria no documentada)
+# Fecha de extracción archivada: 2026-11-25; nuevas consultas: fecha real en log
 from pathlib import Path
 import logging
+import os
 from datetime import datetime
 ROOT = Path(__file__).resolve().parents[1]
 CRUDO = ROOT / 'datos_crudos'
@@ -14,7 +15,7 @@ FECHA_INICIO = '2014-01-01'
 FECHA_CORTE = '2023-12-31'
 for carpeta in (CRUDO, PROCESADO, SALIDAS):
     carpeta.mkdir(parents=True, exist_ok=True)
-logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s', handlers=[logging.FileHandler(ROOT/'log_ejecucion.txt', encoding='utf-8'), logging.StreamHandler()])
+logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s', handlers=[logging.FileHandler(ROOT/'log_verificacion.txt', encoding='utf-8'), logging.StreamHandler()])
 import pandas as pd, numpy as np, hashlib, re
 b=pd.read_csv(CRUDO/f'bcrp_crudo_{CODIGO}.csv')
 # El endpoint en inglés devuelve etiquetas tipo Jan.2014; normalizar separadores.
@@ -63,5 +64,5 @@ monthly['n_colocaciones']=monthly.n_colocaciones.fillna(0).astype(int)
 monthly=monthly.merge(b[b.tramo=='corto'][['periodo','moneda','tasa_bancaria']].rename(columns={'tasa_bancaria':'tasa_bancaria_corto'}),on=['periodo','moneda'],how='left',validate='one_to_one')
 monthly.to_csv(PROCESADO/f'mensual_{CODIGO}.csv',index=False)
 h=hashlib.sha256(path.read_bytes()).hexdigest(); (ROOT/'sha256.txt').write_text(h+'  '+path.name+'\n')
-readme=ROOT/'README.md'; txt=readme.read_text(); txt=txt.split('\n## Resultado de ejecución')[0]; readme.write_text(txt+f'\n## Resultado de ejecución\nSHA-256: {h}\nFilas comparables: {len(a)}; meses con colocaciones: {a.periodo.nunique()}\n',encoding='utf-8')
+
 logging.info('Comparables %d; meses efectivos %d; hash %s',len(a),a.periodo.nunique(),h)
