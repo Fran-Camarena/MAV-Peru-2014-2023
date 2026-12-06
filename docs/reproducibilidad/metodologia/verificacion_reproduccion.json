@@ -1,0 +1,52 @@
+{
+  "modo": "archivo",
+  "nueva_extraccion_http": false,
+  "python": "3.13.5",
+  "bases": {
+    "datos_procesados_2024200487f.csv": {
+      "estructura": true,
+      "tipos": true,
+      "coincidencia_celdas": 1.0,
+      "filas_original": 140,
+      "filas_nuevas": 140,
+      "sha256_original": "5415bb3ff28770e022350076531e0f17e92fb69e1849cc41cd91501e45f0135f",
+      "sha256_regenerado": "5415bb3ff28770e022350076531e0f17e92fb69e1849cc41cd91501e45f0135f",
+      "identidad_binaria": true
+    },
+    "mensual_2024200487f.csv": {
+      "estructura": true,
+      "tipos": true,
+      "coincidencia_celdas": 1.0,
+      "filas_original": 240,
+      "filas_nuevas": 240,
+      "sha256_original": "cec7900c8d5b4382cba9faf2540fdb784144f3ab62610480dc17f7edf23a1671",
+      "sha256_regenerado": "cec7900c8d5b4382cba9faf2540fdb784144f3ab62610480dc17f7edf23a1671",
+      "identidad_binaria": true
+    }
+  },
+  "tablas_csv_identicas": {
+    "tabla_descriptiva_general.csv": true,
+    "tabla_plazo.csv": true,
+    "tabla_anual.csv": true,
+    "exclusiones.csv": true,
+    "tabla_positivos_moneda.csv": true,
+    "tabla_riesgo.csv": true,
+    "tabla_empresa.csv": true,
+    "tabla_contrastes.csv": true,
+    "tabla_correlacion.csv": true,
+    "tabla_resumen.csv": true
+  },
+  "figuras_generadas": [
+    "anual.png",
+    "distribucion.png",
+    "emisores.png",
+    "mensual.png",
+    "moneda.png",
+    "plazo.png",
+    "spread_PEN.png",
+    "spread_USD.png",
+    "tasas_PEN.png",
+    "tasas_USD.png"
+  ],
+  "aprobada_equivalencia": true
+}

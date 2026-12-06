@@ -1,0 +1,168 @@
+id,empresa,fecha,tasa_mav,plazo,moneda,monto_colocado,monto_demandado,ratio_do,monto_usd,instrumento,riesgo,pagina_pdf
+1,Agrícola y Ganadera Chavín de Huántar S.A.,23/04/2013,6.0%,180 días,USD,500.0,"1,400.0",2.80,500.0,Instrumentos de Corto Plazo,CP-2,2
+2,Agrícola y Ganadera Chavín de Huántar S.A.,29/05/2013,6.0%,120 días,USD,500.0,951.0,1.90,500.0,Instrumentos de Corto Plazo,CP-2,2
+3,Agrícola y Ganadera Chavín de Huántar S.A.,22/08/2013,6.0%,180 días,USD,500.0,618.0,1.24,500.0,Instrumentos de Corto Plazo,CP-2,2
+4,Agrícola y Ganadera Chavín de Huántar S.A.,12/12/2013,5.9%,180 días,USD,974.0,"1,424.0",1.46,974.0,Instrumentos de Corto Plazo,CP-2,2
+5,A. Jaime Rojas Representaciones Generales S. A.,28/01/2014,6.0%,180 días,USD,"1,000.0","1,265.0",1.27,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+6,Triton Trading S.A.,26/02/2014,6.0%,180 días,USD,500.0,880.0,1.76,500.0,Instrumentos de Corto Plazo,CP-2,2
+7,Agrícola y Ganadera Chavín de Huántar S.A.,13/03/2014,5.9%,210 días,USD,500.0,854.0,1.71,500.0,Instrumentos de Corto Plazo,CP-2,2
+8,Agrícola y Ganadera Chavín de Huántar S.A.,5/06/2014,5.9%,240 días,USD,500.0,591.0,1.18,500.0,Instrumentos de Corto Plazo,CP-2,2
+9,A. Jaime Rojas Representaciones Generales S. A.,26/06/2014,6.2%,1 año,USD,"1,000.0","1,320.0",1.32,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+10,Medrock Corporation S.A.C.,31/07/2014,3.7%,180 días,USD,"1,000.0","2,793.0",2.79,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+11,Agrícola y Ganadera Chavín de Huántar S.A.,14/08/2014,5.9%,270 días,USD,500.0,"1,062.0",2.12,500.0,Instrumentos de Corto Plazo,CP-2,2
+12,Triton Trading S.A.,21/08/2014,5.6%,180 días,USD,"1,000.0","3,607.0",3.61,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+13,Agrícola y Ganadera Chavín de Huántar S.A.,28/08/2014,5.8%,330 días,USD,500.0,908.0,1.82,500.0,Instrumentos de Corto Plazo,CP-2,2
+14,Medrock Corporation S.A.C.,28/08/2014,3.4%,180 días,USD,"1,000.0","2,769.0",2.77,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+15,Triton Trading S.A.,29/08/2014,5.3%,180 días,USD,500.0,"1,294.0",2.59,500.0,Instrumentos de Corto Plazo,CP-2,2
+16,A. Jaime Rojas Representaciones Generales S. A.,14/10/2014,5.3%,1 año,USD,"1,000.0","3,346.0",3.35,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+17,Agrícola y Ganadera Chavín de Huántar S.A.,19/11/2014,5.1%,150 días,USD,500.0,"2,061.0",4.12,500.0,Instrumentos de Corto Plazo,CP-2,2
+18,Edpyme Inversiones La Cruz S.A.,4/12/2014,6.4%,180 días,PEN,"7,000.0","8,570.0",1.22,"2,379.3",Instrumentos de Corto Plazo,CP-1,2
+19,Medrock Corporation S.A.C.,2/02/2015,3.0%,180 días,USD,"1,000.0","2,198.0",2.20,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+20,Medrock Corporation S.A.C.,26/02/2015,2.8%,180 días,USD,"1,000.0","2,563.0",2.56,"1,000.0",Instrumentos de Corto Plazo,CP-1,2
+21,Triton Trading S.A.,25/03/2015,3.8%,180 días,USD,"2,000.0","3,362.0",1.68,"2,000.0",Instrumentos de Corto Plazo,CP-2,2
+22,Agrícola y Ganadera Chavín de Huántar S.A.,28/04/2015,5.0%,245 días,USD,500.0,672.0,1.34,500.0,Instrumentos de Corto Plazo,CP-2,2
+23,Edpyme Inversiones La Cruz S.A.,13/05/2015,6.0%,270 días,PEN,"3,500.0","3,950.0",1.13,"1,110.1",Instrumentos de Corto Plazo,CP-1,2
+24,Tekton Corporación S.A.,28/05/2015,4.5%,270 días,USD,500.0,738.0,1.48,500.0,Instrumentos de Corto Plazo,CP-2,2
+25,Edpyme Inversiones La Cruz S.A.,2/06/2015,6.3%,1 año,PEN,"8,520.0","8,520.0",1.00,"2,697.9",Instrumentos de Corto Plazo,CP-1,2
+26,Tekton Corporación S.A.,12/06/2015,4.9%,270 días,USD,543.0,543.0,1.00,543.0,Instrumentos de Corto Plazo,CP-2,2
+27,A. Jaime Rojas Representaciones Generales S. A.,16/06/2015,5.0%,1 año,USD,"1,000.0","1,430.0",1.43,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+28,Agrícola y Ganadera Chavín de Huántar S.A.,20/07/2015,5.4%,270 días,USD,424.0,424.0,1.00,424.0,Instrumentos de Corto Plazo,CP-2,2
+29,Medrock Corporation S.A.C.,20/08/2015,2.4%,180 días,USD,"1,000.0","1,426.0",1.43,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+30,Tekton Corporación S.A.,31/08/2015,5.0%,170 días,USD,425.0,425.0,1.00,425.0,Instrumentos de Corto Plazo,CP-2,2
+31,Electrovía S.A.C.,2/09/2015,7.1%,180 días,PEN,"2,133.0","2,133.0",1.00,656.9,Instrumentos de Corto Plazo,CP-2,2
+32,Medrock Corporation S.A.C.,2/09/2015,6.3%,167 días,PEN,"3,150.0","4,150.0",1.32,970.1,Instrumentos de Corto Plazo,CP-1,2
+33,Triton Trading S.A.,1/10/2015,5.5%,180 días,USD,"2,000.0","2,136.0",1.07,"2,000.0",Instrumentos de Corto Plazo,CP-2,2
+34,Agrícola y Ganadera Chavín de Huántar S.A.,6/10/2015,5.8%,234 días,USD,500.0,639.0,1.28,500.0,Instrumentos de Corto Plazo,CP-2,2
+35,Electrovía S.A.C.,22/10/2015,8.2%,180 días,PEN,"2,023.0","2,023.0",1.00,620.2,Instrumentos de Corto Plazo,CP-2,2
+36,Agrícola y Ganadera Chavín de Huántar S.A.,16/12/2015,5.5%,240 días,USD,500.0,963.0,1.93,500.0,Instrumentos de Corto Plazo,CP-2,2
+37,Edpyme Inversiones La Cruz S.A.,29/12/2015,9.9%,Semestral,PEN,"12,000.0","12,000.0",1.00,"3,527.3",Bonos Corporativos,A+,2
+38,Agrícola y Ganadera Chavín de Huántar S.A.,6/01/2016,5.5%,260 días,USD,400.0,870.0,2.18,400.0,Instrumentos de Corto Plazo,CP-2,2
+39,Ciudaris Consultores Inmobiliarios S.A.,18/01/2016,7.5%,Anual,USD,"1,150.0","1,150.0",1.00,"1,150.0",Bonos Corporativos,A-,2
+40,Electrovía S.A.C.,4/02/2016,8.5%,180 días,PEN,"2,036.0","2,146.0",1.05,582.7,Instrumentos de Corto Plazo,CP-2,2
+41,Medrock Corporation S.A.C.,16/02/2016,4.0%,180 días,USD,812.0,812.0,1.00,812.0,Instrumentos de Corto Plazo,CP-2,2
+42,A. Jaime Rojas Representaciones Generales S. A.,1/03/2016,7.5%,6 meses,USD,605.0,608.0,1.00,605.0,Bonos Corporativos,A-,2
+43,Electrovía S.A.C.,3/03/2016,8.8%,180 días,PEN,"1,404.0","1,510.0",1.08,399.8,Instrumentos de Corto Plazo,CP-2,2
+44,Medrock Corporation S.A.C.,8/03/2016,3.5%,180 días,USD,500.0,700.0,1.40,500.0,Instrumentos de Corto Plazo,CP-2,2
+45,Electrovía S.A.C.,21/04/2016,8.8%,180 días,PEN,"1,429.0","1,429.0",1.00,439.7,Instrumentos de Corto Plazo,CP-2,2
+46,A. Jaime Rojas Representaciones Generales S. A.,28/04/2016,6.0%,1 año,USD,"1,000.0","1,144.0",1.14,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+47,Medrock Corporation S.A.C.,28/04/2016,3.0%,180 días,USD,263.0,263.0,1.00,263.0,Instrumentos de Corto Plazo,CP-1,2
+48,Electrovía S.A.C.,1/06/2016,8.5%,Semestral,PEN,"2,104.0","2,144.0",1.02,623.6,Instrumentos de Corto Plazo,CP-2,2
+49,BPO Consulting,7/06/2016,8.5%,270 días,PEN,"1,500.0","1,601.0",1.07,451.7,Instrumentos de Corto Plazo,CP-2,2
+50,A. Jaime Rojas Representaciones Generales S. A.,8/06/2016,7.5%,Semestral,USD,780.0,780.0,1.00,780.0,Bonos Corporativos,A-,2
+51,Agrícola y Ganadera Chavín de Huántar S.A.,7/07/2016,5.5%,260 días,USD,500.0,"1,615.0",3.23,500.0,Instrumentos de Corto Plazo,CP-2,2
+52,Viaconsumo S.A.C.,18/07/2016,8.6%,180 días,PEN,"4,000.0","4,090.0",1.02,"1,219.9",Instrumentos de Corto Plazo,CP-2,2
+53,Electrovía S.A.C.,20/07/2016,8.5%,180 días,PEN,"2,000.0","2,143.0",1.07,607.0,Instrumentos de Corto Plazo,CP-2,2
+54,Electrovía S.A.C.,10/08/2016,8.5%,180 días,PEN,"2,000.0","2,046.0",1.02,605.3,Instrumentos de Corto Plazo,CP-2,2
+55,Agrícola y Ganadera Chavín de Huántar S.A.,11/08/2016,5.3%,270 días,USD,500.0,"1,872.0",3.74,500.0,Instrumentos de Corto Plazo,CP-2,2
+56,A. Jaime Rojas Representaciones Generales S. A.,17/08/2016,5.4%,1 año,USD,"1,000.0","2,170.0",2.17,"1,000.0",Instrumentos de Corto Plazo,CP-2,2
+57,Ciudaris Consultores Inmobiliarios S.A.,25/08/2016,6.9%,Anual,USD,419.0,"1,040.0",2.48,419.0,Bonos Corporativos,A-,2
+58,Electrovía S.A.C.,1/09/2016,8.0%,180 días,PEN,"1,460.0","4,334.0",2.97,430.0,Instrumentos de Corto Plazo,CP-2,2
+59,Agrícola y Ganadera Chavín de Huántar S.A.,20/09/2016,5.0%,270 días,USD,500.0,"1,817.0",3.63,500.0,Instrumentos de Corto Plazo,CP-2,3
+60,Gerens Escuela de Gestión y Economía S.A.,21/09/2016,8.5%,1 año,PEN,"4,675.0","7,405.2",1.58,"1,379.5",Instrumentos de Corto Plazo,CP-2,3
+61,Electrovía S.A.C.,15/11/2016,7.7%,180 días,PEN,"1,400.0","2,460.0",1.76,409.0,Instrumentos de Corto Plazo,CP-2,3
+62,Viaconsumo S.A.C.,28/11/2016,8.1%,1 año,PEN,"1,358.0","2,820.0",2.08,397.3,Instrumentos de Corto Plazo,CP-2,3
+63,Electrovía S.A.C.,15/12/2016,7.3%,180 días,PEN,"2,100.0","3,707.0",1.77,618.2,Instrumentos de Corto Plazo,CP-2,3
+64,BPO Consulting,27/12/2016,8.3%,270 días,PEN,"1,500.0","2,500.0",1.67,442.0,Instrumentos de Corto Plazo,CP-2,3
+65,Electrovía S.A.C.,16/01/2017,7.2%,180 días,PEN,495.0,495.0,1.00,147.1,Instrumentos de Corto Plazo,CP-2,3
+66,Viaconsumo S.A.C.,17/01/2017,8.1%,180 días,PEN,"3,363.0","5,897.0",1.75,997.6,Instrumentos de Corto Plazo,CP-2,3
+67,Viaconsumo S.A.C.,20/01/2017,8.1%,270 días,PEN,"1,700.0","2,321.0",1.37,509.3,Instrumentos de Corto Plazo,CP-2,3
+68,Electrovía S.A.C.,2/02/2017,7.3%,1 año,PEN,"1,250.0","1,272.0",1.02,382.0,Instrumentos de Corto Plazo,CP-2,3
+69,BPO Consulting,9/03/2017,8.1%,270 días,PEN,"1,500.0","2,193.0",1.46,455.4,Instrumentos de Corto Plazo,CP-2,3
+70,A. Jaime Rojas Representaciones Generales S. A.,19/04/2017,7.0%,Semestral,USD,"1,000.0","1,710.0",1.71,"1,000.0",Bonos Corporativos,A-,3
+71,Agrícola y Ganadera Chavín de Huántar S.A.,17/05/2017,4.8%,270 días,USD,500.0,"1,100.0",2.20,500.0,Instrumentos de Corto Plazo,CP-2,3
+72,Agrícola y Ganadera Chavín de Huántar S.A.,27/06/2017,4.5%,270 días,USD,500.0,"1,661.0",3.32,500.0,Instrumentos de Corto Plazo,CP-2,3
+73,Viaconsumo S.A.C.,19/07/2017,8.0%,270 días,PEN,"2,858.0","2,858.0",1.00,880.5,Instrumentos de Corto Plazo,CP-2,3
+74,A. Jaime Rojas Representaciones Generales S. A.,25/07/2017,6.0%,Semestral,USD,"1,000.0","3,274.0",3.27,"1,000.0",Bonos Corporativos,A-,3
+75,Agrícola y Ganadera Chavín de Huántar S.A.,28/08/2017,4.0%,270 días,USD,400.0,"1,369.0",3.42,400.0,Instrumentos de Corto Plazo,CP-2,3
+76,Gerens Escuela de Gestión y Economía S.A.,3/10/2017,8.5%,1 año,PEN,"4,675.0","4,828.0",1.03,"1,429.2",Instrumentos de Corto Plazo,CP-2,3
+77,BPO Consulting,5/10/2017,7.1%,270 días,PEN,"1,500.0","3,020.0",2.01,460.1,Instrumentos de Corto Plazo,CP-2,3
+78,Agrícola y Ganadera Chavín de Huántar S.A.,15/11/2017,4.0%,270 días,USD,500.0,"1,027.0",2.05,500.0,Instrumentos de Corto Plazo,CP-1,3
+79,Electrovía S.A.C.,17/11/2017,7.7%,1 año,PEN,"3,971.0","3,971.0",1.00,"1,221.1",Instrumentos de Corto Plazo,CP-2,3
+80,Viaconsumo S.A.C.,22/11/2017,8.8%,360 días,PEN,"3,000.0","3,417.0",1.14,927.1,Instrumentos de Corto Plazo,CP-2,3
+81,BPO Consulting,12/12/2017,6.7%,270 días,PEN,"1,500.0","3,450.0",2.30,463.2,Instrumentos de Corto Plazo,CP-2,3
+82,Agrícola y Ganadera Chavín de Huántar S.A.,9/01/2018,4.1%,270 días,USD,500.0,875.0,1.75,500.0,Instrumentos de Corto Plazo,CP-2,3
+83,Agrícola y Ganadera Chavín de Huántar S.A.,20/02/2018,5.0%,270 días,USD,500.0,557.0,1.11,500.0,Instrumentos de Corto Plazo,CP-2,3
+84,Representaciones Quimica Europea S.A.C.,28/02/2018,5.8%,1 año,USD,742.0,742.0,1.00,742.0,Instrumentos de Corto Plazo,CP-2,3
+85,Agrícola y Ganadera Chavín de Huántar S.A.,27/03/2018,5.1%,270 días,USD,500.0,839.0,1.68,500.0,Instrumentos de Corto Plazo,CP-2,3
+86,A. Jaime Rojas Representaciones Generales S. A.,24/04/2018,7.0%,Semestral,USD,598.0,598.0,1.00,598.0,Bonos Corporativos,A-,3
+87,Eco Acuícola S.A.C.,25/04/2018,7.0%,270 días,USD,"7,500.0","7,722.0",1.03,"7,500.0",Instrumentos de Corto Plazo,CP-2,3
+88,Representaciones Quimica Europea S.A.C.,22/05/2018,6.0%,1 año,USD,258.0,390.0,1.51,258.0,Instrumentos de Corto Plazo,CP-2,3
+89,Agrícola y Ganadera Chavín de Huántar S.A.,23/05/2018,4.9%,270 días,USD,400.0,925.0,2.31,400.0,Instrumentos de Corto Plazo,CP-2,3
+90,A. Jaime Rojas Representaciones Generales S. A.,30/05/2018,6.9%,Semestral,USD,800.0,990.0,1.24,800.0,Bonos Corporativos,A-,3
+91,Agrícola y Ganadera Chavín de Huántar S.A.,20/06/2018,5.0%,270 días,USD,600.0,731.0,1.22,600.0,Instrumentos de Corto Plazo,CP-2,3
+92,A. Jaime Rojas Representaciones Generales S. A.,24/07/2018,7.0%,Semestral,USD,787.0,787.0,1.00,787.0,Bonos Corporativos,A-,3
+93,Agrícola y Ganadera Chavín de Huántar S.A.,15/08/2018,4.8%,270 días,USD,500.0,679.0,1.36,500.0,Instrumentos de Corto Plazo,CP-2,3
+94,BPO Consulting,5/09/2018,6.7%,270 días,PEN,"1,500.0","2,452.0",1.63,452.5,Instrumentos de Corto Plazo,CP-2,3
+95,Agrícola y Ganadera Chavín de Huántar S.A.,11/10/2018,4.7%,270 días,USD,500.0,634.0,1.27,500.0,Instrumentos de Corto Plazo,CP-2,3
+96,Eco Acuícola S.A.C.,12/10/2018,6.5%,270 días,USD,"5,132.0",0.0,0.00,"5,132.0",Instrumentos de Corto Plazo,CP-2,3
+97,Eco Acuícola S.A.C.,21/11/2018,6.5%,270 días,USD,"2,300.0","3,030.0",1.32,"2,300.0",Instrumentos de Corto Plazo,CP-2,3
+98,Agrícola y Ganadera Chavín de Huántar S.A.,22/11/2018,6.0%,270 días,USD,500.0,630.0,1.26,500.0,Instrumentos de Corto Plazo,CP-2,3
+99,Agrícola y Ganadera Chavín de Huántar S.A.,27/12/2018,7.0%,270 días,USD,500.0,578.0,1.16,500.0,Instrumentos de Corto Plazo,CP-2,3
+100,Agrícola y Ganadera Chavín de Huántar S.A.,21/02/2019,6.8%,270 días,USD,400.0,633.0,1.58,400.0,Instrumentos de Corto Plazo,CP-2,3
+101,Camposur Inc S.A.,7/03/2019,8.8%,180 días,USD,575.0,575.0,1.00,575.0,Instrumentos de Corto Plazo,CP-2,3
+102,Representaciones Quimica Europea S.A.C.,12/03/2019,6.5%,1 año,USD,500.0,752.0,1.50,500.0,Instrumentos de Corto Plazo,CP-2,3
+103,Atria Energía S.A.C.,13/03/2019,5.3%,1 año,USD,"2,478.0","4,203.0",1.70,"2,478.0",Instrumentos de Corto Plazo,CP-1,3
+104,Agrícola y Ganadera Chavín de Huántar S.A.,27/03/2019,6.5%,270 días,USD,600.0,"1,022.0",1.70,600.0,Instrumentos de Corto Plazo,CP-2,3
+105,Camposur Inc S.A.,29/05/2019,8.7%,180 días,USD,345.0,345.0,1.00,345.0,Instrumentos de Corto Plazo,CP-2,3
+106,A. Jaime Rojas Representaciones Generales S. A.,30/05/2019,6.5%,180 días,USD,700.0,"1,532.0",2.19,700.0,Instrumentos de Corto Plazo,CP-2,3
+107,Eco Acuícola S.A.C.,26/06/2019,6.5%,270 días,USD,"7,225.0","7,279.0",1.01,"7,225.0",Instrumentos de Corto Plazo,CP-2,3
+108,Agrícola y Ganadera Chavín de Huántar S.A.,5/07/2019,6.5%,270 días,USD,500.0,0.0,0.00,500.0,Instrumentos de Corto Plazo,CP-2,3
+109,A. Jaime Rojas Representaciones Generales S. A.,12/07/2019,6.0%,180 días,USD,500.0,"1,514.0",3.03,500.0,Instrumentos de Corto Plazo,CP-2,3
+110,Agrícola y Ganadera Chavín de Huántar S.A.,24/07/2019,6.0%,270 días,USD,500.0,707.0,1.41,500.0,Instrumentos de Corto Plazo,CP-2,3
+111,Agrícola y Ganadera Chavín de Huántar S.A.,14/08/2019,9.0%,Semestral,USD,"1,722.0","1,722.0",1.00,"1,722.0",Bonos Corporativos,A,3
+112,Lari Contratistas S.A.C.,22/08/2019,7.0%,1 año,USD,569.0,675.0,1.19,569.0,Instrumentos de Corto Plazo,A,3
+113,Eco Acuícola S.A.C.,23/08/2019,6.5%,270 días,USD,"6,595.0","6,595.0",1.00,"6,595.0",Instrumentos de Corto Plazo,CP-2,3
+114,A. Jaime Rojas Representaciones Generales S. A.,27/08/2019,6.5%,180 días,USD,500.0,708.0,1.42,500.0,Instrumentos de Corto Plazo,CP-2,3
+115,Agrícola y Ganadera Chavín de Huántar S.A.,27/08/2019,9.0%,Semestral,USD,442.0,456.0,1.03,442.0,Bonos Corporativos,A,3
+116,Agrícola y Ganadera Chavín de Huántar S.A.,11/09/2019,6.5%,270 días,USD,500.0,677.0,1.35,500.0,Instrumentos de Corto Plazo,CP-2,3
+117,Representaciones Quimica Europea S.A.C.,13/09/2019,6.5%,1 año,USD,489.0,840.0,1.72,489.0,Instrumentos de Corto Plazo,CP-2,3
+118,Agrícola y Ganadera Chavín de Huántar S.A.,19/09/2019,9.0%,Semestral,USD,434.0,434.0,1.00,434.0,Bonos Corporativos,A,3
+119,Agrícola y Ganadera Chavín de Huántar S.A.,4/10/2019,9.0%,Semestral,USD,694.0,694.0,1.00,694.0,Bonos Corporativos,A,3
+120,Camposur Inc S.A.,17/10/2019,9.3%,270 días,PEN,"4,000.0","4,000.0",1.00,"1,186.9",Instrumentos de Corto Plazo,CP-2,3
+121,Agrícola y Ganadera Chavín de Huántar S.A.,7/11/2019,9.0%,Semestral,USD,360.0,360.0,1.00,360.0,Bonos Corporativos,A,4
+122,Agrícola y Ganadera Chavín de Huántar S.A.,22/11/2019,9.0%,Semestral,USD,348.0,483.0,1.39,348.0,Bonos Corporativos,A,4
+123,A. Jaime Rojas Representaciones Generales S. A.,29/11/2019,6.5%,180 días,USD,"1,000.0","1,757.0",1.76,"1,000.0",Instrumentos de Corto Plazo,CP-2,4
+124,Agrícola y Ganadera Chavín de Huántar S.A.,29/11/2019,6.5%,240 días,USD,500.0,761.0,1.52,500.0,Instrumentos de Corto Plazo,CP-2,4
+125,Agrícola y Ganadera Chavín de Huántar S.A.,18/12/2019,6.5%,270 días,USD,400.0,835.0,2.09,400.0,Instrumentos de Corto Plazo,CP-2,4
+126,Agrícola y Ganadera Chavín de Huántar S.A.,8/01/2020,6.5%,270 días,USD,292.0,292.0,1.00,292.0,Instrumentos de Corto Plazo,CP-2,4
+127,Agrícola y Ganadera Chavín de Huántar S.A.,14/01/2020,6.5%,270 días,USD,308.0,368.0,1.19,308.0,Instrumentos de Corto Plazo,CP-2,4
+128,Lari Contratistas S.A.C.,30/01/2020,7.5%,1 año,PEN,"2,877.0","2,877.0",1.00,860.1,Instrumentos de Corto Plazo,CP-2,4
+129,Agrícola y Ganadera Chavín de Huántar S.A.,6/05/2020,6.5%,270 días,USD,305.0,305.0,1.00,305.0,Instrumentos de Corto Plazo,CP-2,4
+130,A. Jaime Rojas Representaciones Generales S. A.,27/05/2020,7.5%,390 días,USD,949.0,949.0,1.00,949.0,Bonos Corporativos,A-,4
+131,Agrícola y Ganadera Chavín de Huántar S.A.,3/06/2020,7.5%,270 días,USD,500.0,508.0,1.02,500.0,Instrumentos de Corto Plazo,CP-2,4
+132,A. Jaime Rojas Representaciones Generales S. A.,14/07/2020,8.0%,390 días,USD,270.0,270.0,1.00,270.0,Bonos Corporativos,A-,4
+133,Bosques Amazónicos S.A.C.,23/07/2020,8.0%,1 año,USD,"1,019.0","1,055.0",1.04,"1,019.0",Instrumentos de Corto Plazo,CP-2,4
+134,Bosques Amazónicos S.A.C.,30/07/2020,8.0%,1 año,USD,985.0,985.0,1.00,985.0,Instrumentos de Corto Plazo,CP-2,4
+135,Bosques Amazónicos S.A.C.,20/08/2020,8.0%,1 año,USD,"1,496.0","1,607.0",1.07,"1,496.0",Instrumentos de Corto Plazo,CP-2,4
+136,Eco Acuícola S.A.C.,3/09/2020,6.5%,270 días,USD,"2,542.0","2,575.0",1.01,"2,542.0",Instrumentos de Corto Plazo,CP-2,4
+137,Eco Acuícola S.A.C.,10/09/2020,6.5%,270 días,USD,570.0,570.0,1.00,570.0,Instrumentos de Corto Plazo,CP-2,4
+138,Agrícola y Ganadera Chavín de Huántar S.A.,10/09/2020,7.0%,270 días,USD,500.0,628.0,1.26,500.0,Instrumentos de Corto Plazo,CP-2,4
+139,Agrícola y Ganadera Chavín de Huántar S.A.,15/10/2020,6.5%,270 días,USD,600.0,"1,081.0",1.80,600.0,Instrumentos de Corto Plazo,CP-2,4
+140,Agrícola y Ganadera Chavín de Huántar S.A.,5/11/2020,6.5%,270 días,USD,600.0,810.0,1.35,600.0,Instrumentos de Corto Plazo,CP-2,4
+141,A. Jaime Rojas Representaciones Generales S. A.,22/12/2020,6.5%,390 días,USD,500.0,750.0,1.50,500.0,Bonos Corporativos,A-,4
+142,Agrícola y Ganadera Chavín de Huántar S.A.,26/01/2021,6.5%,270 días,USD,495.0,799.0,1.61,495.0,Instrumentos de Corto Plazo,CP-2,4
+143,Agrícola y Ganadera Chavín de Huántar S.A.,19/02/2021,6.5%,270 días,USD,262.0,262.0,1.00,262.0,Instrumentos de Corto Plazo,CP-2,4
+144,Agrícola y Ganadera Chavín de Huántar S.A.,11/03/2021,6.0%,270 días,USD,500.0,728.0,1.46,500.0,Instrumentos de Corto Plazo,CP-2,4
+145,Eco Acuícola S.A.C.,9/04/2021,6.5%,270 días,USD,"4,950.0","4,950.0",1.00,"4,950.0",Instrumentos de Corto Plazo,CP-2,4
+146,Agrícola y Ganadera Chavín de Huántar S.A.,1/07/2021,6.0%,270 días,USD,500.0,713.0,1.43,500.0,Instrumentos de Corto Plazo,CP-2,4
+147,Eco Acuícola S.A.C.,1/07/2021,6.5%,180 días,USD,828.0,828.0,1.00,828.0,Instrumentos de Corto Plazo,CP-2,4
+148,Agrícola y Ganadera Chavín de Huántar S.A.,6/08/2021,6.0%,270 días,USD,600.0,720.0,1.20,600.0,Instrumentos de Corto Plazo,CP-2,4
+149,A. Jaime Rojas Representaciones Generales S. A.,24/08/2021,6.5%,290 días,USD,883.0,883.0,1.00,883.0,Bonos Corporativos,A-,4
+150,Agrícola y Ganadera Chavín de Huántar S.A.,2/12/2021,4.2%,235 días,USD,500.0,"1,399.0",2.80,500.0,Instrumentos de Corto Plazo,CP-2,4
+151,A. Jaime Rojas Representaciones Generales S. A.,21/12/2021,6.0%,390 días,USD,600.0,600.0,1.00,600.0,Instrumentos de Corto Plazo,A-,4
+152,Agrícola y Ganadera Chavín de Huántar S.A.,17/01/2022,5.9%,269 días,USD,600.0,"1,696.0",2.83,600.0,Instrumentos de Corto Plazo,CP-2,4
+153,Agrícola y Ganadera Chavín de Huántar S.A.,11/04/2022,6.5%,275 días,USD,500.0,963.0,1.93,500.0,Instrumentos de Corto Plazo,CP-2,4
+154,Lari Contratistas S.A.C.,9/06/2022,6.5%,1 año,USD,"1,000.0","1,119.0",1.12,"1,000.0",Instrumentos de Corto Plazo,CP-2,4
+155,Agrícola y Ganadera Chavín de Huántar S.A.,16/06/2022,6.0%,272 días,USD,500.0,"1,102.0",2.20,500.0,Instrumentos de Corto Plazo,CP-2,4
+156,Agrícola y Ganadera Chavín de Huántar S.A.,26/08/2022,5.9%,269 días,USD,500.0,"1,065.0",2.13,500.0,Instrumentos de Corto Plazo,CP-2,4
+157,Agrícola y Ganadera Chavín de Huántar S.A.,5/10/2022,5.0%,266 días,USD,600.0,"1,546.0",2.58,600.0,Instrumentos de Corto Plazo,CP-2,4
+158,Agrícola y Ganadera Chavín de Huántar S.A.,27/10/2022,5.0%,272 días,USD,500.0,801.0,1.60,500.0,Instrumentos de Corto Plazo,CP-2,4
+159,Agrícola y Ganadera Chavín de Huántar S.A.,29/11/2022,6.0%,274 días,USD,400.0,780.0,1.95,400.0,Instrumentos de Corto Plazo,CP-2,4
+160,A. Jaime Rojas Representaciones Generales S. A.,7/12/2022,6.8%,1 año y 1 mes,USD,120.0,120.0,1.00,120.0,Bonos Corporativos,A-,4
+161,A. Jaime Rojas Representaciones Generales S. A.,16/12/2022,7.0%,1 año y 1 mes,USD,"2,000.0","2,209.0",1.10,"2,000.0",Bonos Corporativos,A-,4
+162,Agrícola y Ganadera Chavín de Huántar S.A.,19/01/2023,6.0%,272 días,USD,500.0,"1,009.0",2.02,500.0,Instrumentos de Corto Plazo,CP-2,4
+163,Agrícola y Ganadera Chavín de Huántar S.A.,26/05/2023,5.9%,269 días,USD,500.0,"1,147.0",2.29,500.0,Instrumentos de Corto Plazo,CP-2,4
+164,Agrícola y Ganadera Chavín de Huántar S.A.,20/07/2023,6.3%,272 días,USD,500.0,634.0,1.27,500.0,Instrumentos de Corto Plazo,CP-2,4
+165,Agrícola y Ganadera Chavín de Huántar S.A.,11/09/2023,6.3%,268 días,USD,500.0,580.0,1.16,500.0,Instrumentos de Corto Plazo,CP-2,4
+166,Agrícola y Ganadera Chavín de Huántar S.A.,26/10/2023,7.5%,1 año,USD,"1,000.0","1,253.0",1.25,"1,000.0",Instrumentos de Corto Plazo,CP-2,4
+167,Agrícola y Ganadera Chavín de Huántar S.A.,16/11/2023,7.0%,272 dias,USD,859.0,859.0,1.00,859.0,Instrumentos de Corto Plazo,CP-2,4

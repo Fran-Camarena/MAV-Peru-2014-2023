@@ -1,0 +1,66 @@
+{
+  "n": 140,
+  "emisores": 16,
+  "meses_calendario": 120,
+  "meses_observados": 87,
+  "meses_sin_operaciones": 33,
+  "meses_por_moneda": {
+    "PEN": 24,
+    "USD": 74
+  },
+  "positivas": 117,
+  "negativas": 23,
+  "empates": 0,
+  "monto_total_miles_usd": 127774.7,
+  "tasa_mav_media": 6.255,
+  "tasa_bancaria_media": 7.887880714285714,
+  "spread_media": 1.6328807142857145,
+  "spread_mediana": 1.9374000000000002,
+  "spread_sd": 1.602895101649379,
+  "spread_q1": 0.34669999999999973,
+  "spread_q3": 2.691675,
+  "spread_min": -1.8721999999999996,
+  "spread_max": 5.7143,
+  "convencional": {
+    "n": 140,
+    "media_pp": 1.6328807142857145,
+    "t": 12.05350564994375,
+    "gl": 139,
+    "p": 2.3764831355396782e-23,
+    "ic95_inferior": 1.365033710368589,
+    "ic95_superior": 1.90072771820284
+  },
+  "agrupado_empresa": {
+    "grupos": 16,
+    "media_pp": 1.6328807142857145,
+    "ee": 0.30074080978548845,
+    "t": 5.429528222160507,
+    "gl": 15,
+    "p": 6.969643902150013e-05,
+    "ic95_inferior": 0.9918668519371561,
+    "ic95_superior": 2.273894576634273
+  },
+  "agrupado_mes": {
+    "grupos": 87,
+    "media_pp": 1.6328807142857145,
+    "ee": 0.17249248461276467,
+    "t": 9.466387581762962,
+    "gl": 86,
+    "p": 5.5265744404745994e-15,
+    "ic95_inferior": 1.2899770038048417,
+    "ic95_superior": 1.9757844247665872
+  },
+  "media_meses": {
+    "n": 87,
+    "media_pp": 1.613140996168582,
+    "t": 9.657111504689931,
+    "gl": 86,
+    "p": 2.262301129860087e-15,
+    "ic95_inferior": 1.2810729482628873,
+    "ic95_superior": 1.9452090440742769
+  },
+  "signos_p": 2.3310651653913926e-16,
+  "ponderado_monto": 1.3379599047385748,
+  "media_empresas": 1.567733140992717,
+  "sin_emisor_principal": 1.829716049382716
+}
