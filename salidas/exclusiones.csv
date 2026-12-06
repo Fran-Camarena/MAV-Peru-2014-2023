@@ -1,0 +1,24 @@
+id,empresa,fecha,tasa_mav,plazo,moneda,monto_colocado,monto_demandado,ratio_do,monto_usd,instrumento,riesgo,pagina_pdf,plazo_dias,periodo,tramo,motivo_exclusion,serie,tasa_bancaria
+37,Edpyme Inversiones La Cruz S.A.,2015-12-29,9.9,Semestral,PEN,12000.0,12000.0,1.0,3527.3,Bonos Corporativos,A+,2,,2015-12,largo,Plazo no interpretable,PN07806NM,10.0708
+39,Ciudaris Consultores Inmobiliarios S.A.,2016-01-18,7.5,Anual,USD,1150.0,1150.0,1.0,1150.0,Bonos Corporativos,A-,2,,2016-01,largo,Plazo no interpretable,PN07826NM,7.3157
+42,A. Jaime Rojas Representaciones Generales S. A.,2016-03-01,7.5,6 meses,USD,605.0,608.0,1.0,605.0,Bonos Corporativos,A-,2,180.0,2016-03,corto,Instrumento distinto de corto plazo,PN07823NM,7.8486
+48,Electrovía S.A.C.,2016-06-01,8.5,Semestral,PEN,2104.0,2144.0,1.02,623.6,Instrumentos de Corto Plazo,CP-2,2,,2016-06,largo,Plazo no interpretable,PN07806NM,10.0443
+50,A. Jaime Rojas Representaciones Generales S. A.,2016-06-08,7.5,Semestral,USD,780.0,780.0,1.0,780.0,Bonos Corporativos,A-,2,,2016-06,largo,Plazo no interpretable,PN07826NM,7.1451
+57,Ciudaris Consultores Inmobiliarios S.A.,2016-08-25,6.9,Anual,USD,419.0,1040.0,2.48,419.0,Bonos Corporativos,A-,2,,2016-08,largo,Plazo no interpretable,PN07826NM,7.0879
+70,A. Jaime Rojas Representaciones Generales S. A.,2017-04-19,7.0,Semestral,USD,1000.0,1710.0,1.71,1000.0,Bonos Corporativos,A-,3,,2017-04,largo,Plazo no interpretable,PN07826NM,6.883
+74,A. Jaime Rojas Representaciones Generales S. A.,2017-07-25,6.0,Semestral,USD,1000.0,3274.0,3.27,1000.0,Bonos Corporativos,A-,3,,2017-07,largo,Plazo no interpretable,PN07826NM,6.8922
+86,A. Jaime Rojas Representaciones Generales S. A.,2018-04-24,7.0,Semestral,USD,598.0,598.0,1.0,598.0,Bonos Corporativos,A-,3,,2018-04,largo,Plazo no interpretable,PN07826NM,6.6041
+90,A. Jaime Rojas Representaciones Generales S. A.,2018-05-30,6.9,Semestral,USD,800.0,990.0,1.24,800.0,Bonos Corporativos,A-,3,,2018-05,largo,Plazo no interpretable,PN07826NM,6.6683
+92,A. Jaime Rojas Representaciones Generales S. A.,2018-07-24,7.0,Semestral,USD,787.0,787.0,1.0,787.0,Bonos Corporativos,A-,3,,2018-07,largo,Plazo no interpretable,PN07826NM,6.6562
+111,Agrícola y Ganadera Chavín de Huántar S.A.,2019-08-14,9.0,Semestral,USD,1722.0,1722.0,1.0,1722.0,Bonos Corporativos,A,3,,2019-08,largo,Plazo no interpretable,PN07826NM,6.5207
+115,Agrícola y Ganadera Chavín de Huántar S.A.,2019-08-27,9.0,Semestral,USD,442.0,456.0,1.03,442.0,Bonos Corporativos,A,3,,2019-08,largo,Plazo no interpretable,PN07826NM,6.5207
+118,Agrícola y Ganadera Chavín de Huántar S.A.,2019-09-19,9.0,Semestral,USD,434.0,434.0,1.0,434.0,Bonos Corporativos,A,3,,2019-09,largo,Plazo no interpretable,PN07826NM,6.5063
+119,Agrícola y Ganadera Chavín de Huántar S.A.,2019-10-04,9.0,Semestral,USD,694.0,694.0,1.0,694.0,Bonos Corporativos,A,3,,2019-10,largo,Plazo no interpretable,PN07826NM,6.4838
+121,Agrícola y Ganadera Chavín de Huántar S.A.,2019-11-07,9.0,Semestral,USD,360.0,360.0,1.0,360.0,Bonos Corporativos,A,4,,2019-11,largo,Plazo no interpretable,PN07826NM,6.4318
+122,Agrícola y Ganadera Chavín de Huántar S.A.,2019-11-22,9.0,Semestral,USD,348.0,483.0,1.39,348.0,Bonos Corporativos,A,4,,2019-11,largo,Plazo no interpretable,PN07826NM,6.4318
+130,A. Jaime Rojas Representaciones Generales S. A.,2020-05-27,7.5,390 días,USD,949.0,949.0,1.0,949.0,Bonos Corporativos,A-,4,390.0,2020-05,largo,Instrumento distinto de corto plazo,PN07826NM,6.2479
+132,A. Jaime Rojas Representaciones Generales S. A.,2020-07-14,8.0,390 días,USD,270.0,270.0,1.0,270.0,Bonos Corporativos,A-,4,390.0,2020-07,largo,Instrumento distinto de corto plazo,PN07826NM,6.2119
+141,A. Jaime Rojas Representaciones Generales S. A.,2020-12-22,6.5,390 días,USD,500.0,750.0,1.5,500.0,Bonos Corporativos,A-,4,390.0,2020-12,largo,Instrumento distinto de corto plazo,PN07826NM,6.0294
+149,A. Jaime Rojas Representaciones Generales S. A.,2021-08-24,6.5,290 días,USD,883.0,883.0,1.0,883.0,Bonos Corporativos,A-,4,290.0,2021-08,corto,Instrumento distinto de corto plazo,PN07823NM,6.1439
+160,A. Jaime Rojas Representaciones Generales S. A.,2022-12-07,6.8,1 año y 1 mes,USD,120.0,120.0,1.0,120.0,Bonos Corporativos,A-,4,,2022-12,largo,Plazo no interpretable,PN07826NM,6.2827
+161,A. Jaime Rojas Representaciones Generales S. A.,2022-12-16,7.0,1 año y 1 mes,USD,2000.0,2209.0,1.1,2000.0,Bonos Corporativos,A-,4,,2022-12,largo,Plazo no interpretable,PN07826NM,6.2827
