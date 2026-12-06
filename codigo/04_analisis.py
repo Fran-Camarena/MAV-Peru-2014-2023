@@ -1,9 +1,10 @@
 # Fran Camarena Alvarez
 # Matrícula: 2024200487f
 # Tema: Mercado Alternativo de Valores (MAV); número pendiente
-# Fecha de extracción: 2026-11-25 (según log archivado; zona horaria no documentada)
+# Fecha de extracción archivada: 2026-11-25; nuevas consultas: fecha real en log
 from pathlib import Path
 import logging
+import os
 from datetime import datetime
 ROOT = Path(__file__).resolve().parents[1]
 CRUDO = ROOT / 'datos_crudos'
@@ -14,7 +15,7 @@ FECHA_INICIO = '2014-01-01'
 FECHA_CORTE = '2023-12-31'
 for carpeta in (CRUDO, PROCESADO, SALIDAS):
     carpeta.mkdir(parents=True, exist_ok=True)
-logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s', handlers=[logging.FileHandler(ROOT/'log_ejecucion.txt', encoding='utf-8'), logging.StreamHandler()])
+logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s', handlers=[logging.FileHandler(ROOT/'log_verificacion.txt', encoding='utf-8'), logging.StreamHandler()])
 import pandas as pd, numpy as np, matplotlib.pyplot as plt, json
 from scipy.stats import spearmanr
 a=pd.read_csv(PROCESADO/f'datos_procesados_{CODIGO}.csv')
@@ -38,3 +39,6 @@ for moneda,g in m.groupby('moneda'):
     f,ax=plt.subplots(figsize=(10,4)); ax.scatter(t,g.spread_medio_pp,s=18); ax.axhline(0,color='gray'); ax.set(ylabel='Spread (pp)',title=f'Spread mensual pareado — {moneda}'); f.tight_layout(); f.savefig(SALIDAS/f'spread_{moneda}.png',dpi=180); plt.close(f)
 print(res.to_string(index=False)); logging.info('Tablas y figuras generadas')
 (SALIDAS/'resultados.json').write_text(json.dumps({'n':len(a),'meses_con_colocaciones':int(a.periodo.nunique()),'spread_medio_pp':float(a.spread_pp.mean()),'proporcion_positiva':float((a.spread_pp>0).mean())},indent=2))
+# Complemento del artículo: inferencia agrupada y seis figuras empíricas.
+import runpy
+runpy.run_path(str(ROOT/'codigo'/'05_contraste_adicional.py'), run_name='__main__')
